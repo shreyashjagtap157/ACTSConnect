@@ -80,3 +80,10 @@ The primary repository has longstanding issues concerning asynchronous operation
 ## License
 
 See the repository's [LICENSE](LICENSE), if present, and verify the licensing of any external submodules before redistribution.
+
+
+## External collaboration status
+
+The reviewed repository has no root `LICENSE` file and its canonical source layout remains unresolved. The primary tree contains a `frontend/` and `acts-connect-backend/`, a declared frontend submodule referencing a different owner/path, and separate account repositories that may contain legacy copies. Do not submit redistributable code or documentation until the owner selects a licence and identifies the canonical frontend and backend sources.
+
+For now, use issues for architecture discussion and reproducible bug reports only. See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/LICENSING_STATUS.md](docs/LICENSING_STATUS.md).
